@@ -1,0 +1,63 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Projects</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+    
+    <nav>
+        <h2 class="logo">K.</h2>
+        <ul>
+            <li><a href="{% url 'home' %}">Home</a></li>
+            <li><a href="{% url 'about' %}">About</a></li>
+            <li><a href="{% url 'skills' %}">Skills</a></li>
+            <li><a href="{% url 'projects' %}">Projects</a></li>
+            <li><a href="{% url 'contact' %}">Contact</a></li>
+        </ul>
+    </nav>
+    
+
+    <section class="page projects">
+
+        <h1>Projects</h1>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <h2>Neykuri</h2>
+                <p>
+                    An e-commerce website that enables people from coastal and hilly regions
+                    to trade their products across India.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h2>Railway Track Monitoring System</h2>
+                <p>
+                    An IoT-based safety system that monitors railway track conditions in real time
+                    using sensors and alerts to prevent train collisions.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h2>PowerTrack – Smart Energy Management System</h2>
+                <p>
+                    An IoT-based system for appliance-level energy monitoring, spending alerts,
+                    predictive analytics, and carbon footprint reduction.
+                </p>
+            </div>
+
+        </div>
+
+
+    </section>
+    <footer class="footer">
+        <p>© 2026 Kamalitha. All rights reserved.</p>
+    </footer>
+    
+</body>
+</html>

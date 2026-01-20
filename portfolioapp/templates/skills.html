@@ -1,0 +1,85 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Skills</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    
+</head>
+<body>
+
+    <nav>
+        <h2 class="logo">K.</h2>
+        <ul>
+            <li><a href="{% url 'home' %}">Home</a></li>
+            <li><a href="{% url 'about' %}">About</a></li>
+            <li><a href="{% url 'skills' %}">Skills</a></li>
+            <li><a href="{% url 'projects' %}">Projects</a></li>
+            <li><a href="{% url 'contact' %}">Contact</a></li>
+        </ul>
+    </nav>
+    
+
+    <section class="page skills">
+
+        <h1>My Skills</h1>
+
+        <div class="skills-container"> <h2>Technical Skills</h2>
+            <ul class="skill-list">
+                <li>Python</li>
+                <li>Java</li>
+                <li>C</li>
+                <li>JavaScript</li>
+                <li>HTML &amp; CSS</li> <li>Django</li>
+                <li>React</li>
+                <li>Git &amp; GitHub</li>
+                <li>SQLite &amp; MySQL</li>
+                <li>IoT (Arduino, Raspberry Pi, Sensors)</li>
+            </ul>
+
+            <h2>Soft Skills</h2>
+            <ul class="skill-list">
+                <li>Communication</li>
+                <li>Teamwork</li>
+                <li>Time Management</li>
+                <li>Critical Thinking</li>
+                <li>Adaptability &amp; Problem Solving</li>
+            </ul>
+        </div>
+        <h2>Profiles</h2>
+
+            <div class="social-links">
+                <a href="https://github.com/YOUR_USERNAME" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/YOUR_USERNAME" target="_blank">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+
+                <a href="https://leetcode.com/YOUR_USERNAME" target="_blank">
+                    <i class="fas fa-code"></i>
+                </a>
+
+                <a href="https://auth.geeksforgeeks.org/user/YOUR_USERNAME" target="_blank">
+                    <i class="fas fa-laptop-code"></i>
+                </a>
+            </div>
+
+
+        <div class="profile-links">
+           
+            <a href="https://github.com/Kamalitha-26" target="_blank">Github</button></a>
+            <a href="https://www.linkedin.com/in/kamalitha-k-757562328/" target="_blank">LinkedIn</button></a>
+            <a href="https://leetcode.com/u/E4UlNn5iTh/" target="_blank">Leetcode</button></a>
+            <a href="https://www.geeksforgeeks.org/profile/kamaliho1f?tab=activity" target="_blank">Geeksforgeeks</button></a>
+        </div>
+
+    </section>
+    <footer class="footer">
+        <p>© 2026 Kamalitha. All rights reserved.</p>
+    </footer>
+</body>
+</html>

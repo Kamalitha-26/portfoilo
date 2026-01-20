@@ -1,0 +1,330 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 80px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: #e5e7eb;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: calc(100vh - 100px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px;
+}
+
+/* HERO TEXT */
+.hero-text {
+    max-width: 500px;
+}
+
+.hero h1 {
+    font-size: 60px;
+}
+
+.hero span {
+    color: #38bdf8;
+}
+
+.hero p {
+    margin-top: 12px;
+    font-size: 18px;
+    color: #94a3b8;
+}
+
+/* HERO IMAGE */
+.hero-img {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #38bdf8;
+}
+
+section{
+    padding: 60px 10%;
+}
+section h1 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+section h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+/*About Page Style */
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.about-text {
+    width: 60%;
+}
+
+.about-text h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #94a3b8;
+}
+
+.about-image {
+    width: 35%;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 12px;
+}
+/* COMMON PAGE STYLE             */
+
+
+.page {
+    min-height: calc(100vh - 100px);
+    padding: 20px 10%;
+    margin-top: 1px;   
+}
+
+.page h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.page p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #94a3b8;
+}
+/* Skills Page Styles            */
+
+.skills h2 {
+    margin-top: 30px;
+    color: #38bdf8;
+}
+
+.skill-list {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+.skill-list li {
+    margin-bottom: 10px;
+    font-size: 17px;
+}
+
+/* Social Icons                  */
+
+.social-links {
+    margin-top: 20px;
+    display: flex;
+    gap: 45px;
+}
+
+.social-links a {
+    font-size: 32px;
+    color: #e5e7eb;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    color: #38bdf8;
+    transform: scale(1.1);
+}
+
+/* Projects Page Styles          */
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.project-card {
+    background: #020617;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #1e293b;
+    transition: 0.3s;
+}
+
+.project-card h2 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: #94a3b8;
+    line-height: 1.6;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+/* Contact Page Styles           */
+
+.contact-links {
+    margin-top: 40px;
+    display: flex;
+    gap: 40px;
+}
+
+.contact-links a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 20px;
+    color: #e5e7eb;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact-links i {
+    font-size: 32px;
+}
+
+.contact-links a:hover {
+    color: #38bdf8;
+    transform: translateY(-3px);
+}
+.contact-links {
+    margin-top: 40px;
+    display: flex;
+    gap: 40px;
+}
+
+/* Footer                        */
+
+.footer {
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 60px;
+    border-top: 1px solid #1e293b;
+    color: #94a3b8;
+    font-size: 14px;
+}
+/* ============================= */
+/* Contact Page – Premium Style  */
+/* ============================= */
+
+.contact-wrapper {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: start;
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: #94a3b8;
+}
+
+.contact-info a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+/* FORM */
+.contact-form {
+    background: #020617;
+    padding: 30px;
+    border-radius: 14px;
+    border: 1px solid #1e293b;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 15px;
+    background: transparent;
+    border: 1px solid #1e293b;
+    border-radius: 8px;
+    color: #e5e7eb;
+    font-size: 15px;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #64748b;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #38bdf8;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    background: #38bdf8;
+    color: #020617;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #0ea5e9;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
+

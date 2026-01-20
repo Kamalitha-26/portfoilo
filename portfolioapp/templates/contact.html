@@ -1,0 +1,66 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <nav>
+        <h2 class="logo">K.</h2>
+        <ul>
+            <li><a href="{% url 'home' %}">Home</a></li>
+            <li><a href="{% url 'about' %}">About</a></li>
+            <li><a href="{% url 'skills' %}">Skills</a></li>
+            <li><a href="{% url 'projects' %}">Projects</a></li>
+            <li><a href="{% url 'contact' %}">Contact</a></li>
+        </ul>
+    </nav>
+    
+
+    <!-- Contact Section -->
+    <section class="page contact">
+
+        <h1>Contact Me</h1>
+
+        <p>
+            Feel free to reach out to me for projects,any professional opportunities.
+        </p>
+
+        <!-- Contact Details -->
+        <div class="contact-details">
+            <p><strong>Email:</strong> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kamalitha.7g@gmail.com"target="_blank">kamalitha.7g@gmail.com</a></p>
+            <p><strong>Whatsapp:</strong> <a href="https://wa.me/919629102075?text=Hello%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect"target="_blank">Chat on WhatsApp</a></p>
+            <p><strong>Location:</strong> India</p>
+        </div>
+
+        <!-- Contact Form -->
+        <form method="post">
+            {% csrf_token %}
+
+            <div class="form-group">
+                <label for="name">Name</label><br>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label><br>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message</label><br>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+    </section>
+    <footer class="footer">
+    <p>© 2026 Kamalitha. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
